@@ -233,14 +233,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 
-<!-- TOOLS_HEALTH_START -->
-## 🔍 Tool Health Status
-
-| Check Date | Status |
-|------------|--------|
-| Last Checked | **2026-11-23** |
-| Checked By | [GitHub Actions](https://github.com/DHO212/bug-bounty-toolkit/actions) |
-<!-- TOOLS_HEALTH_END -->
 
 ---
 
@@ -252,3 +244,12 @@ MIT License — see [LICENSE](LICENSE) for details.
 | Tools Referenced | **20** |
 | Last Updated | **2026-11-23** |
 <!-- WEEKLY_STATS_END -->
+
+<!-- TOOLS_HEALTH_START -->
+## 🔍 Tool Health Status
+
+| Check Date | Status |
+|------------|--------|
+| Last Checked | **2026-11-30** |
+| Checked By | [GitHub Actions](https://github.com/DHO212/bug-bounty-toolkit/actions) |
+<!-- TOOLS_HEALTH_END -->
