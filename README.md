@@ -1,6 +1,7 @@
 # 🎯 Bug Bounty Toolkit
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
+[![Last Updated](https://img.shields.io/badge/last%20updated-2026-12-15-blue.svg)](https://github.com/DHO212/bug-bounty-toolkit)
 [![Last Updated](https://img.shields.io/badge/last%20updated-2026-12-07-blue.svg)](https://github.com/DHO212/bug-bounty-toolkit)
 [![Last Updated](https://img.shields.io/badge/last%20updated-2026-11-30-blue.svg)](https://github.com/DHO212/bug-bounty-toolkit)
 [![Last Updated](https://img.shields.io/badge/last%20updated-2026-11-23-blue.svg)](https://github.com/DHO212/bug-bounty-toolkit)
@@ -246,14 +247,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
-<!-- WEEKLY_STATS_START -->
-## 📊 Weekly Stats
-
-| Metric | Value |
-|--------|-------|
-| Tools Referenced | **22** |
-| Last Updated | **2026-12-07** |
-<!-- WEEKLY_STATS_END -->
 
 <!-- TOOLS_HEALTH_START -->
 ## 🔍 Tool Health Status
@@ -263,3 +256,14 @@ MIT License — see [LICENSE](LICENSE) for details.
 | Last Checked | **2026-12-15** |
 | Checked By | [GitHub Actions](https://github.com/DHO212/bug-bounty-toolkit/actions) |
 <!-- TOOLS_HEALTH_END -->
+
+---
+
+<!-- WEEKLY_STATS_START -->
+## 📊 Weekly Stats
+
+| Metric | Value |
+|--------|-------|
+| Tools Referenced | **23** |
+| Last Updated | **2026-12-15** |
+<!-- WEEKLY_STATS_END -->
